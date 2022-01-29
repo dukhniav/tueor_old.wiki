@@ -4,6 +4,6 @@ development
 - dev_< area >_/<issue #/>
 
 testing
-- test_<area >_<issue #>
+- test_< area >_<issue #>
 
 staging
