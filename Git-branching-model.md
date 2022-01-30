@@ -1,5 +1,5 @@
 [more info](https://github.com/dukhniav/tueor/pull/new/dev_temlates_19)
-
+[Atlassin - Bitbucket - Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 ## The main branches 
 
 At the core, the development model is greatly inspired by existing models out there. The central repo holds two main branches with an infinite lifetime:
