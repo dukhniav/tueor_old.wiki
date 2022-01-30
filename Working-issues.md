@@ -1,4 +1,4 @@
-https://github.blog/2011-04-09-issues-2-0-the-next-generation/
+
 
 ### Checking out and working issues
 
@@ -18,3 +18,4 @@ Example: `dev_19_model-fix`
 ### Checking in and closing
 
 
+[Atlassian - Git Basics](https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud#git-branch-to-merge)
