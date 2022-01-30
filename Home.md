@@ -7,6 +7,6 @@ table of contents
     * [Git flow](Git-branching-model)
 2. Testing
 3. Django
-  - Models
-  - Views
-  - Templates
+    - Models
+    - Views
+    - Templates
